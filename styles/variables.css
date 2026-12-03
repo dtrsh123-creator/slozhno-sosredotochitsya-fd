@@ -2,3 +2,14 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --bg-image: url(../images/cover-image-dark.png);
+  --bg-color: #000028;
+  --btn-color: #FF0070;
+  --font: 'IBM Plex mono';
+  --title-color: #DB00FF;
+  --accent-color: #FF0070;
+  --paragraph-text-color: #000028;
+  --font-size: 18px;
+  --text-color: #F1B2CE;
+}

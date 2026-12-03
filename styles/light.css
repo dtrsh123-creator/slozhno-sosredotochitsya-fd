@@ -1,12 +1,69 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
-
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  --title-decor: #FFC2E6;
+  --paragraph-text-color: #353430;
+  --bg-image: url(../images/cover-image-light.png);
+  --text-color: #353430;
+  --accent-color: #FF8DCB;
+  --btn-color: #353430;
+}
+
+.theme-light .header_title {
+    color :#FFC2E6;
+}
+
+.theme-light .footer_title {
+  color: #FFC2E6
+}
+
+.theme-light .header_rec {
+  display: none;
+}
+
+.theme-light .header__theme-menu-button:hover {
+  border: 1px solid #353430;
+}
+
+.theme-light .container_title_decor {
+  background-color: #FF8DCB;
+}
+
+@media(prefers-color-scheme: light) {
+  :root.theme-auto {
+  --title-decor: #FFC2E6;
+  --paragraph-text-color: #353430;
+  --bg-image: url(../images/cover-image-light.png);
+  --text-color: #353430;
+  --accent-color: #FF8DCB;
+  --btn-color: #353430;
+  }
+
+  .theme-auto .header_rec {
+    display: none;
+  }
+  
+  .theme-auto .header_title {
+    color: #FFC2E6;
+  }
+
+  .theme-auto .footer_title {
+    color: #FFC2E6
+  }
+
+  .theme-auto .header_rec {
+    display: none;
+  }
+
+  .theme-auto .header__theme-menu-button:hover {
+    border: 1px solid #353430;
+  }
+
+  .theme-auto .container_title_decor {
+    background-color: #FF8DCB;
+  }
+}
+
+@media(min-width: 1024px) {
+  .footer_title {
+    text-shadow: 4px 4px 0 #FF0070;
+  }
 }
