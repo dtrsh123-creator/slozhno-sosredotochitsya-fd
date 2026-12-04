@@ -307,7 +307,7 @@
 
 /*футер*/
 
-.footer {
+.footer_zone {
   position: relative;
   min-block-size: 100vh;
   display: grid;
@@ -494,7 +494,7 @@
     margin: 0 10px;
   }
 
-  .footer {
+  .footer_zone {
     margin-block-start: 40px;
   }
 
