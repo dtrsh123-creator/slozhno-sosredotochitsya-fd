@@ -49,10 +49,6 @@
     color: #FFC2E6
   }
 
-  .theme-auto .header_rec {
-    display: none;
-  }
-
   .theme-auto .header__theme-menu-button:hover {
     border: 1px solid #353430;
   }
