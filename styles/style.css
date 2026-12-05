@@ -30,7 +30,7 @@
 }
 
 .header__theme-menu-button {
-  padding: 1.5px 13px;
+  padding: 0 13px;
   background: transparent;
   border: none;
   color: var(--btn-color);
@@ -174,7 +174,7 @@
 
 .word_link {
   text-decoration: none;
-  text-shadow: 2px 2px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--accent-color);
 }
 
 .word_link:hover {
