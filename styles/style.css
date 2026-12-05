@@ -251,6 +251,7 @@
   font-size: var(--font-size);
   background-color: var(--btn-color);
   font-weight: 400;
+  line-height: 23.4px;
 }
 
 .content_section-three {
@@ -373,7 +374,6 @@
   }
 
   .content_section-three {
-    width: 472px;
     margin-inline-start: 10px;
   }
 
