@@ -174,7 +174,7 @@
 
 .word_link {
   text-decoration: none;
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 2px 2px 0 var(--accent-color);
 }
 
 .word_link:hover {
@@ -242,6 +242,7 @@
 
 .section_title-three {
   max-inline-size: 315px;
+  line-height: 23.4px;
 }
 
 .container_title_decor {
